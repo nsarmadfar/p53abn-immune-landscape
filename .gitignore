@@ -1,0 +1,6 @@
+data/simulated/*.h5ad
+__pycache__/
+*.log
+log_*.txt
+results_02.log
+lightning_logs/

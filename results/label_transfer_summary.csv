@@ -1,0 +1,6 @@
+,value
+reference_accuracy,0.9992361111111111
+query_accuracy_known_types,0.9935377303813608
+fraction_low_certainty,0.006297552218391132
+mast_median_certainty,0.9297921657562256
+known_median_certainty,0.9999996423721313

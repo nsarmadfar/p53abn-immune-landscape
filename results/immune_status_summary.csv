@@ -1,0 +1,8 @@
+,value
+mast_recall,0.8239316239316239
+mast_precision,0.8426573426573427
+final_label_accuracy,0.988145784059499
+hot_cold_agreement,0.9333333333333333
+rho_T_fraction,0.9808676307007785
+rho_T_vs_myeloid,-0.2836484983314794
+p_ifn_hot_vs_cold,1.3821150253016806e-05

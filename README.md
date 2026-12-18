@@ -2,7 +2,11 @@
 
 Mapping the immune cells of p53-abnormal gynaecological tumours with scANVI, splitting tumours into immune-hot and immune-cold, and testing whether immune status is linked to the mutational processes in the tumour.
 
-## Why I built this
+## How this project was made
+
+I made this project with the help of Claude, an AI assistant from Anthropic. I chose the question. Claude designed the analysis, wrote the code and the tests, and wrote the first version of this README. I read the results and figures, checked whether they made biological sense, and asked for changes when something looked wrong. When this README says "I", it means this shared work, but the code and most of the analysis choices are Claude's.
+
+## Why I chose this project
 
 p53-abnormal (p53abn) tumours are the most aggressive group in endometrial cancer, and they also occur in high-grade serous ovarian cancer and in HPV-negative vulvar cancer. They are usually seen as immune-cold, but that is not true for all of them. In p53abn endometrial cancer, about half of the tumours turned out to be rich in tumour-infiltrating lymphocytes, and those patients lived longer [1]. In vulvar cancer, tumours with abnormal p53 were mostly cold, but high numbers of helper T cells were linked to better outcome whatever the p53 or HPV status [2], and monocytes in the tumour epithelium predicted survival on their own, separately from T cells [3].
 
